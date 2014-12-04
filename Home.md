@@ -1,0 +1,17 @@
+Welcome to the provelobern_bicyclerouteplanner wiki!
+
+# Project team
+
+* Benno → Projektleiter auf Seite Pro Velo Bern
+* Elisabeth → Projektleiterin auf Seite Camptocamp, Ansprechsperson
+* Judith, Thomas → Projektkomittee
+* Emmanuel → Kundenverantwortlicher
+
+# Server
+
+
+# Project plan
+
+# Meetings / Scrums
+
+* [[02.12.2014 Kickoff]]
