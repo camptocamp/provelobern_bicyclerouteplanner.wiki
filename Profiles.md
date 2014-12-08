@@ -3,6 +3,7 @@
 Generally:
 * find details on tags and values here: http://taginfo.osm.ch/
 * The highway tag is the primary tag used for any kind of street or way. (not the same as "Autobahn", which is http://taginfo.osm.ch/tags/highway=motorway#map)
+* all [units are km/h](https://github.com/Project-OSRM/osrm-backend/issues/1176#issuecomment-54609766)
 
 ## Tags and Criteria
 
@@ -86,6 +87,19 @@ passes a barrier if:
 * barrier:gate
 * barrier:no
 http://taginfo.osm.ch/keys/barrier#values
+
+```
+take_minimum_of_speeds  = true  -- old
+obey_oneway       = true        -- not used
+obey_bollards       = false    -- not used
+use_restrictions    = true   -- not used
+ignore_areas      = true    -- future feature
+traffic_signal_penalty  = 5  -- seconds (average delay seconds)
+u_turn_penalty      = 20  --  seconds ? (delay seconds)
+use_turn_restrictions   = false -- using OSM turn restriction tags or not
+turn_penalty      = 60  -- value to add for turning, will be used to calculate turn penalties together with the turning angle
+turn_bias         = 1.4  -- turning left has a higher penalty than turning right (value 1 would be equal)
+```
 
 ### excluded
 
