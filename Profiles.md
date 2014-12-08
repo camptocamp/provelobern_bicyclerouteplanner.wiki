@@ -2,7 +2,7 @@
 
 Generally:
 * find details on tags and values here: http://taginfo.osm.ch/
-* The highway tag is the primary tag used for any kind of street or way. (not the same as "Autobahn"), cf. http://taginfo.osm.ch/keys/highway
+* The highway tag is the primary tag used for any kind of street or way. (not the same as "Autobahn", which is http://taginfo.osm.ch/tags/highway=motorway#map), cf. http://taginfo.osm.ch/keys/highway
 
 ## Tags and Criteria
 
@@ -85,7 +85,7 @@ http://taginfo.osm.ch/keys/barrier#values
 
 ### excluded
 
-* any way that has none of the above key/values
+* any way that has none of the above key/values (f.e. railways, highway:motorways)
 
 * ways that have the following key/values are excluded:
  * access:no
