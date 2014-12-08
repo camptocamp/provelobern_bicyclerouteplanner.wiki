@@ -89,13 +89,11 @@ passes a barrier if:
 http://taginfo.osm.ch/keys/barrier#values
 
 OSRM parameters (will be used in the code):
-```
-traffic_signal_penalty  = 5  -- seconds (average delay seconds)
-u_turn_penalty      = 20  --  seconds ? (delay seconds)
-use_turn_restrictions   = false -- using OSM turn restriction tags or not
-turn_penalty      = 60  -- value to add for turning, will be used to calculate turn penalties together with the turning angle
-turn_bias         = 1.4  -- turning left has a higher penalty than turning right (value 1 would be equal)
-```
+ * traffic_signal_penalty  = 5  -- seconds (average delay seconds)
+ * u_turn_penalty      = 20  --  seconds ? (delay seconds)
+ * use_turn_restrictions   = false -- using OSM turn restriction tags or not
+ * turn_penalty      = 60  -- value to add for turning, will be used to calculate turn penalties together  with the turning angle
+ * turn_bias         = 1.4  -- turning left has a higher penalty than turning right (value 1 would be equal)
 
 ### excluded
 
