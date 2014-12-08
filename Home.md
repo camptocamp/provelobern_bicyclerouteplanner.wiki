@@ -18,4 +18,4 @@ Welcome to the provelobern_bicyclerouteplanner wiki!
 
 # Documentation
 
-* profiles
+* [[profiles]]
