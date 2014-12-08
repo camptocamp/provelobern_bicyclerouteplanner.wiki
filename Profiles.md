@@ -92,3 +92,6 @@ http://taginfo.osm.ch/keys/barrier#values
  * access:private
  * access:agricultural
  * access:forestery
+
+### source
+entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua
