@@ -1,0 +1,95 @@
+# Routing profiles
+
+Generally:
+* find details on tags and values here: http://taginfo.osm.ch/
+* The highway tag is the primary tag used for any kind of street or way. (not the same as "Autobahn"), cf. http://taginfo.osm.ch/keys/highway
+
+## Possible tags and criteria:
+
+### included, with speed
+
+* default_speed = 15
+* walking_speed = 6
+
+key: cycleway (speed: default_speed), including:
+* track, lane
+* opposite
+* opposite_lane
+* opposite_track
+* share_busway
+* sharrow
+* shared
+
+key: highway, including:
+  * ["cycleway"] = default_speed,
+  * ["primary"] = default_speed,
+  * ["primary_link"] = default_speed,
+  * ["secondary"] = default_speed,
+  * ["secondary_link"] = default_speed,
+  * ["tertiary"] = default_speed,
+  * ["tertiary_link"] = default_speed,
+  * ["residential"] = default_speed,
+  * ["unclassified"] = default_speed,
+  * ["living_street"] = default_speed,
+  * ["road"] = default_speed,
+  * ["service"] = default_speed,
+  * ["track"] = 12,
+  * ["path"] = 12
+  * ["footway"] = walking_speed,
+  * ["pedestrian"] = walking_speed,
+  * ["steps"] = 2
+
+key railway:
+ * ["platform"] = walking_speed
+
+key amenity:
+ * ["parking"] = 10,
+ * ["parking_entrance"] = 10
+
+key man_made:
+ * ["pier"] = walking_speed
+
+key route:
+ * ["ferry"] = 5
+
+key surfaces (if a highway has this surface, the speed is set by the surface):
+  ["asphalt"] = default_speed,
+  ["cobblestone:flattened"] = 10,
+  ["paving_stones"] = 10,
+  ["compacted"] = 10,
+  ["cobblestone"] = 6,
+  ["unpaved"] = 6,
+  ["fine_gravel"] = 6,
+  ["gravel"] = 6,
+  ["fine_gravel"] = 6,
+  ["pebbelstone"] = 6,
+  ["ground"] = 6,
+  ["dirt"] = 6,
+  ["earth"] = 6,
+  ["grass"] = 6,
+  ["mud"] = 3,
+  ["sand"] = 3
+
+other rules:
+
+passes a barrier if:
+http://taginfo.osm.ch/keys/barrier#values
+* barrier:cycle_barrier
+* barrier:bollard
+* barrier:entrance
+* barrier:cattle_grid
+* barrier:border_control
+* barrier:toll_booth
+* barrier:sally_port
+* barrier:gate
+* barrier:no
+
+### excluded
+
+* any way that has none of the above key/values
+
+* ways that have the following key/values are excluded:
+ * access:no
+ * access:private
+ * access:agricultural
+ * access:forestery
