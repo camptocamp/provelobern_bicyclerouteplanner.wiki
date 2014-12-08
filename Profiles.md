@@ -8,10 +8,9 @@ Generally:
 
 ### included
 
-* default_speed = 15
-* walking_speed = 6
+(speed variables: default_speed = 15 and walking_speed = 6 )
 
-key: cycleway (speed: default_speed), including:
+key: cycleway (speed: 15), including:
 * track, lane
 * opposite
 * opposite_lane
