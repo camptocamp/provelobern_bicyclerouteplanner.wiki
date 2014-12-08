@@ -6,7 +6,7 @@ Generally:
 
 ## Possible tags and criteria:
 
-### included, with speed
+### included
 
 * default_speed = 15
 * walking_speed = 6
