@@ -69,10 +69,9 @@ key surfaces (if a highway has this surface, the speed is set by the surface):
   * ["mud"] = 3,
   * ["sand"] = 3
 
-other rules:
+#### other rules:
 
 passes a barrier if:
-http://taginfo.osm.ch/keys/barrier#values
 * barrier:cycle_barrier
 * barrier:bollard
 * barrier:entrance
@@ -82,6 +81,7 @@ http://taginfo.osm.ch/keys/barrier#values
 * barrier:sally_port
 * barrier:gate
 * barrier:no
+http://taginfo.osm.ch/keys/barrier#values
 
 ### excluded
 
