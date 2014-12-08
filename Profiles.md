@@ -73,7 +73,7 @@ key surfaces (if a highway has this surface, the speed is set by the surface):
 #### other rules:
 
 height data:
- * speed = [speed] *some forumla* [height difference in m]
+ * speed = [speed] *...some forumla...* [height difference in m]
 
 passes a barrier if:
 * barrier:cycle_barrier
