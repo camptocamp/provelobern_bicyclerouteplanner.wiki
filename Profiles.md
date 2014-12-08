@@ -69,7 +69,11 @@ key surfaces (if a highway has this surface, the speed is set by the surface):
   * ["mud"] = 3,
   * ["sand"] = 3
 
+
 #### other rules:
+
+height data:
+ * speed = [speed] *some forumla* [height difference in m]
 
 passes a barrier if:
 * barrier:cycle_barrier
@@ -94,4 +98,6 @@ http://taginfo.osm.ch/keys/barrier#values
  * access:forestery
 
 ### source
-entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua
+entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua (but here with railways)
+
+alternative (simpler): https://github.com/sosm/cbf-routing-profiles/blob/master/bike-city.lua
