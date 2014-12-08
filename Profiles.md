@@ -88,12 +88,8 @@ passes a barrier if:
 * barrier:no
 http://taginfo.osm.ch/keys/barrier#values
 
+OSRM parameters (will be used in the code):
 ```
-take_minimum_of_speeds  = true  -- old
-obey_oneway       = true        -- not used
-obey_bollards       = false    -- not used
-use_restrictions    = true   -- not used
-ignore_areas      = true    -- future feature
 traffic_signal_penalty  = 5  -- seconds (average delay seconds)
 u_turn_penalty      = 20  --  seconds ? (delay seconds)
 use_turn_restrictions   = false -- using OSM turn restriction tags or not
