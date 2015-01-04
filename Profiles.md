@@ -39,14 +39,14 @@ key: highway, including:
   * ["pedestrian"] = walking_speed,
   * ["steps"] = 2
 
-key railway:
+key railway: (bst: ist dies für relevant?)
  * ["platform"] = walking_speed
 
-key amenity:
+key amenity: (bst: ist dies für relevant?)
  * ["parking"] = 10,
  * ["parking_entrance"] = 10
 
-key man_made:
+key man_made: (bst: ist dies relevant?)
  * ["pier"] = walking_speed
 
 key route:
