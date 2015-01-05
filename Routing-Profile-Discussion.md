@@ -26,3 +26,24 @@ A: Die Fahrzeit wird mit speed*distanz berechnet. Dabei wird der Speed gesetzt, 
 
 ## "good cycle routes"
 
+Q: Die Auswahl der grünen Linien ist natürlich aufgrund subjektiver Kriterien von Velofahrenden erfolgt. Wir sollten dieses Dokument als Anhaltspunkt für unser Routing verwenden.
+
+A: Die Auswahl im Routingengine basiert auf einer Prioritätenlogik. OSM hat meines wissens keinen "good for bicycling" tag, der so etwas wiederspiegeln könnte. Vielmehr wird auf eine Kombination von verschiedenen "harten" Faktoren gesetzt. Die implementierte Logik im OSRM Routing Engin basiert auf so einer (auf ibikecph bewährten) Kombination.
+
+## One Way
+
+Q:
+
+A: the following tags / values are respected:
+
+
+* oneway:bicycle=no [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L194) and [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L304)
+
+* cycleway=opposite https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L310
+* cycleway=opposite_lane is also found by the [string.find function](http://lua-users.org/wiki/StringLibraryTutorial) above 
+
+* bicycle=yes (by the [access tag whitelist](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L6))
+* bicycle=designated (by the [access tag whitelist](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L6))
+
+not treated:
+* bicycle:backward=yes -> used 4 times in whole Switzerland. Integration will be costly for very few output. Use (and instruct your users) to tag rather oneway:bicycle=no
