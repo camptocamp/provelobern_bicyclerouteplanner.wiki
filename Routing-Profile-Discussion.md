@@ -4,7 +4,7 @@
 
 Q: Du hast in deinem Mail geschrieben, dass es sich um eine Gewichtung handelt. Allerdings heisst nach meinem Verständnis höhere "Geschwindigkeit" auf höhere Präferenz. Könntest du dies nochmals klarstellen (z.B. bekommen Steps den Wert = 2, default-speed ist aber 15).
 
-A: the values indicated are speed, not weight
+A: the values indicated are speed, not weight. weight might be available in the future: https://github.com/Project-OSRM/osrm-backend/issues/77
 
 ## Big roads
 
@@ -47,3 +47,15 @@ A: the following tags / values are respected:
 
 not treated:
 * bicycle:backward=yes -> used 4 times in whole Switzerland. Integration will be costly for very few output. Use (and instruct your users) to tag rather oneway:bicycle=no
+
+## Anzahl Kreuzungen:
+
+Q: Kreuzungen ohne Vortritt in Fahrtrichtung stellen eine Komforteinbusse dar. Besonders wenn kein Vortritt besteht (wieder auf Quartierstrassen). Eine Route mit möglichst wenig Kreuzungen ist einer mit vielen Kreuzungen zu bevorzugen.
+Eine Überlegung ist, dass solche Kreuzungen ein „Penalty“ bekommen, d.h. eine 300m lange Strasse ohne Kreuzungen durchfährt man schneller als eine gleich lange Strasse mit z.B. 3 gleichberechtigten Kreuzungen.
+Im Routing bekommen einzig die Ampeln ein "Zeit-Penalty".
+
+A: Anzahl Kreuzungen / Grösse der Kreuzung ist nicht bekannt in OSM.
+highway:give_way could be flagged as traffic light, but it depends also on the street size etc.
+
+
+
