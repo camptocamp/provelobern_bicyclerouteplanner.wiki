@@ -111,6 +111,22 @@ OSRM parameters (will be used in the code):
  * access:agricultural
  * access:forestery
 
+### one way tags
+
+the following tags / values are respected:
+
+* oneway:bicycle=no [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L194) and [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L304)
+
+* cycleway=opposite https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L310
+* cycleway=opposite_lane is also found by the [string.find function](http://lua-users.org/wiki/StringLibraryTutorial) above 
+
+* bicycle=yes (by the [access tag whitelist](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L6))
+* bicycle=designated (by the [access tag whitelist](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua#L6))
+
+not treated:
+* bicycle:backward=yes -> used 4 times in whole Switzerland. Integration will be costly for very few output. Use (and instruct your users) to tag rather oneway:bicycle=no
+
+
 ### source
 entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua (but here with railways)
 
