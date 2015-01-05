@@ -115,3 +115,12 @@ OSRM parameters (will be used in the code):
 entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/bicycle.lua (but here with railways)
 
 alternative (simpler): https://github.com/sosm/cbf-routing-profiles/blob/master/bike-city.lua
+
+# diverse / wish
+
+* use weight instead of speed -> https://github.com/Project-OSRM/osrm-backend/issues/77
+* use relations (for SchweizMobil routes) -> https://github.com/Project-OSRM/osrm-backend/issues/482
+* integrate bicycle:backward=yes (but it is only used 4 times in Switzerland)
+* Tags mit highway:give_way gleich wie Traffic Light Penalties behandelt.
+* https://wiki.openstreetmap.org/wiki/DE%3AKey%3Apsv to avoid narrow cycle place next to tram
+* 3D heights in OSM
