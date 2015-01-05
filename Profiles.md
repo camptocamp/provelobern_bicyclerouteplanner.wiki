@@ -78,7 +78,7 @@ key surfaces (if a highway has this surface, the speed is set by the surface):
 height data:
  * speed = [speed] *...some forumla...* [height difference in m]
 
-surface speed
+surface speed:
  * https://github.com/sosm/cbf-routing-profiles/blob/master/bike-city.lua#L113-L125 and https://github.com/sosm/cbf-routing-profiles/blob/master/bike-city.lua#L154
    * with adjust_speed_by_surface(source, surfaces, default) in https://github.com/sosm/cbf-routing-profiles/blob/master/lib/highway.lua#L56-L68
  
