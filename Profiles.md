@@ -116,7 +116,7 @@ entire logic: https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/
 
 alternative (simpler): https://github.com/sosm/cbf-routing-profiles/blob/master/bike-city.lua
 
-# diverse / wish
+# diverse / wish / to discuss
 
 * use weight instead of speed -> https://github.com/Project-OSRM/osrm-backend/issues/77
 * use relations (for SchweizMobil routes) -> https://github.com/Project-OSRM/osrm-backend/issues/482
