@@ -4,7 +4,6 @@ Generally:
 * find details on tags and values here: http://taginfo.osm.ch/
 * The highway tag is the primary tag used for any kind of street or way. (not the same as "Autobahn", which is http://taginfo.osm.ch/tags/highway=motorway#map)
 * all [units are km/h](https://github.com/Project-OSRM/osrm-backend/issues/1176#issuecomment-54609766)
-* [[Routing Profile Discussion]]
 
 
 ## Tags and Criteria
