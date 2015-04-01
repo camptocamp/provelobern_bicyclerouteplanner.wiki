@@ -9,6 +9,8 @@ Welcome to the provelobern_bicyclerouteplanner wiki!
 
 # Server
 
+* URL: provelobern-geomapfish.prod.sig.cloud.camptocamp.net/provelobern/wsgi/
+* ssh provelobern-geomapfish-prod-1.sig.cloud.camptocamp.net -A
 
 # Project plan
 
