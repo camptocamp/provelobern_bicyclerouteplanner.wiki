@@ -1,4 +1,3 @@
-# do once
 
 **IMPORTANT**
 In order to have your changes attributed to you on Github and in the changelog, please type the following commands (once far all):
