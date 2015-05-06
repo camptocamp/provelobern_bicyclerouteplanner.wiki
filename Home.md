@@ -21,3 +21,5 @@ Welcome to the provelobern_bicyclerouteplanner wiki!
 # Documentation
 
 * [[Profiles]]
+* [[Recalculate Networks]]
+* [[Git How To]]
