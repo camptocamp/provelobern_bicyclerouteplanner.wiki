@@ -13,4 +13,5 @@ Add your public key to your github account: https://github.com/settings/ssh
 * log into the server in a terminal
 * `cd /var/www/vhosts/provelobern-geomapfish/private/provelobern_bicyclerouteplanner/`
 * `git pull origin master`
-* `git status`
+* `git status` to control the state of the git repository
+* sometimes, you have to do a `git fetch` to avoid the message  `Your branch is ahead of 'origin/master' by 1 commit.`
