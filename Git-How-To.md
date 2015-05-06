@@ -5,7 +5,7 @@ In order to have your changes attributed to you on Github and in the changelog, 
 ```
 git config --global user.name "Your Name"
 git config --global user.email you@example.com
-
+```
 
 # Get the code from github to the server
 
