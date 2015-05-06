@@ -6,7 +6,7 @@ git config --global user.name "Your Name"
 git config --global user.email you@example.com
 ```
 
-Add your public key to your github account: 
+Add your public key to your github account: https://github.com/settings/ssh
 
 # Get the code from github to the server
 
