@@ -15,7 +15,7 @@ https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routin
 
 * do step 2-3
 * Extract the OSM File from the compressed PBF file, name it switzerland-padded.osm:
- *`osmosis --read-pbf file="switzerland-padded.osm.pbf" --write-xml file="switzerland-padded.osm" `
+ * `osmosis --read-pbf file="switzerland-padded.osm.pbf" --write-xml file="switzerland-padded.osm" `
 * Create a new subfolder
  * `mkdir swiss`
 * Move the .osm and the .osm.pbf into the subfolder:
