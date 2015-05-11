@@ -24,5 +24,5 @@ https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routin
 * Create a new file with clipped data around a BBOX, f.e. Bern area (about 5 min network generation time) : 
  * `osmosis  --read-xml enableDateParsing=no file=swiss/switzerland-padded.osm  --bounding-box top=47 left=7.2 bottom=46.9 right=7.6 --write-pbf file=switzerland-padded.osm.pbf`
 * Continue with steps 4-6 (Importing OSM data, stop networks, Generating OSRM networks)
- * you can also just generate one profile, by doing f.e. only the fast one `../generate_new_network.sh PROFILES="fast"` at step 6.
+ * you can also just generate one profile, by doing f.e. only the fast one `../generate_new_network.sh fast` at step 6.
 
