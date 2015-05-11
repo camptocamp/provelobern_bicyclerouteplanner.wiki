@@ -18,5 +18,5 @@ https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routin
 * Create a new subfolder `mkdir swiss`
 * Move the .osm and the .osm.pbf into the subfolder: `mv switzerland-padded.osm.pbf swiss/switzerland-padded.osm.pbf` and `mv switzerland-padded.osm swiss/switzerland-padded.osm`
 * Create a new file with clipped data around a BBOX, f.e. Bern area : `osmosis  --read-xml enableDateParsing=no file=swiss/switzerland-padded.osm  --bounding-box top=47 left=7.2 bottom=46.9 right=7.6 --write-pbf file=switzerland-padded.osm.pbf`
-* Continue with steps 4-6
+* Continue with steps 4-6 (Importing OSM data, stop networks, Generating OSRM networks)
 
