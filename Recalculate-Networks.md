@@ -1,5 +1,6 @@
 # Update OSM Data
 
+* `cd /var/www/vhosts/provelobern-geomapfish/private/provelobern_bicyclerouteplanner/routing`
 * Do steps 2-7 in
 https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routing/README
 
