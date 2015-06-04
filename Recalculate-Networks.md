@@ -8,6 +8,8 @@ https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routin
 
 * Change profile in https://github.com/camptocamp/provelobern_bicyclerouteplanner/tree/master/routing/profiles
 * Put the code on the server: [[Git How To]]
+* go to the folder by doing `cd /var/www/vhosts/provelobern-geomapfish/private/provelobern_bicyclerouteplanner/routing/<a date value>/`
+* copie and overwrite the profile files: `cp ../profiles/fast.lua ../profiles/quiet.lua ../profiles/ebike.lua profiles/`
 * Do steps 5-7 in
 https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routing/README
 
