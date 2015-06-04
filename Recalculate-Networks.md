@@ -6,6 +6,8 @@ https://github.com/camptocamp/provelobern_bicyclerouteplanner/blob/master/routin
 
 # Update Profile
 
+## Update Profile without updating OSM data
+
 * Change profile in https://github.com/camptocamp/provelobern_bicyclerouteplanner/tree/master/routing/profiles
 * Put the code on the server: [[Git How To]]
 * go to the folder by doing `cd /var/www/vhosts/provelobern-geomapfish/private/provelobern_bicyclerouteplanner/routing/<a date value>/`
