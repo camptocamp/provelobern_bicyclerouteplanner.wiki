@@ -9,8 +9,8 @@ Welcome to the provelobern_bicyclerouteplanner wiki!
 
 # Server
 
-* URL: http://provelobern-geomapfish.prod.sig.cloud.camptocamp.net/provelobern/wsgi/
-* `ssh username@provelobern-geomapfish-prod-1.sig.cloud.camptocamp.net -A`, f.e. `ssh bsteiner@provelobern-geomapfish-prod-1.sig.cloud.camptocamp.net -A`
+* URL: http://provelobern-geomapfish.prod.sig.cloud.camptocamp.net/
+* `ssh username@provelobern-geomapfish-prod-2.sig.cloud.camptocamp.net -A`, f.e. `ssh bsteiner@provelobern-geomapfish-prod-2.sig.cloud.camptocamp.net -A`
 
 # Project plan
 
