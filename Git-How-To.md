@@ -11,6 +11,7 @@ Add your public key to your github account: https://github.com/settings/ssh
 # Get the code from github to the server
 
 * log into the server in a terminal (see the [main wiki page, section server](https://github.com/camptocamp/provelobern_bicyclerouteplanner/wiki#server))
+ * attention: don't forget the trailing `-A`
 * `cd /var/www/vhosts/provelobern-geomapfish/private/provelobern_bicyclerouteplanner/`
 * `git pull origin master`
 * `git status` to control the state of the git repository
