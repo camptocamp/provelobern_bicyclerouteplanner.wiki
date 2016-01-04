@@ -12,6 +12,8 @@ Welcome to the provelobern_bicyclerouteplanner wiki!
 * URL: http://provelobern-geomapfish.prod.sig.cloud.camptocamp.net/
 * `ssh username@provelobern-geomapfish-prod-2.sig.cloud.camptocamp.net -A`
  * f.e. `ssh bsteiner@provelobern-geomapfish-prod-2.sig.cloud.camptocamp.net -A`
+ * change to the sidev user: `sudo -u sigdev bash -l`
+
 
 # Project plan
 
